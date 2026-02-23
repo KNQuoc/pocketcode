@@ -1,0 +1,23 @@
+{
+  "name": "pocketcode",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "pocketcode": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "node-pty": "^1.0.0",
+    "ws": "^8.18.0",
+    "@pocketcode/shared": "workspace:*",
+    "@pocketcode/server": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@types/ws": "^8.5.0",
+    "@types/node": "^22.0.0"
+  }
+}
